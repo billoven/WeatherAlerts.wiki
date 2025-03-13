@@ -1,4 +1,3 @@
-# WeatherAlerts User Guide
 
 ## Overview
 The **WeatherAlerts** script monitors weather conditions from a MySQL database and sends email alerts when predefined thresholds are crossed. Alerts are configured in a JSON file, allowing flexible customization.
@@ -70,6 +69,8 @@ Example alert:
 - **cooldown**: Minimum time (in minutes) before the same alert is sent again.
 - **stations**: List of weather stations.
 - **recipients**: Email addresses to notify.
+- **exclude_hours**: List of hours to exclude (e.g., `[6, 9]` to ignore sunrise cooling periods).
+- **exclude_months**: List of months to exclude (e.g., `[12, 1, 2]` to ignore winter months).
 
 ## Running the Script
 To execute the script manually:
